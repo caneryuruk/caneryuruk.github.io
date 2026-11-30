@@ -17,7 +17,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/ caneryuruk/ caneryuruk.github.io/lab09-sorting/data-structures-and-algorithms-c-lab-9-sorting-caneryuruk-main/MainProgram.cpp) |
+| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/ caneryuruk/ caneryuruk.github.io/lab09-sorting/data-structures-and-algorithms-c-lab-9-sorting-caneryuruk-main) |
 
 ---
 
